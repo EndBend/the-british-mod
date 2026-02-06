@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "the_british_mod",
+  "version": "${version}",
+  "name": "The British Mod",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/the_british_mod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "com.github.endbend.the_british_mod.client.TheBritishModClient"
+    ],
+    "main": [
+      "com.github.endbend.the_british_mod.TheBritishMod"
+    ]
+  },
+  "mixins": [
+    "the_british_mod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

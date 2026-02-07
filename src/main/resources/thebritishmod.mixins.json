@@ -1,7 +1,7 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "com.github.endbend.the_british_mod.mixin",
+  "package": "com.github.endbend.thebritishmod.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
   ],

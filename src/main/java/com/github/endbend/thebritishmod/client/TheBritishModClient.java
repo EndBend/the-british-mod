@@ -1,4 +1,4 @@
-package com.github.endbend.the_british_mod.client;
+package com.github.endbend.thebritishmod.client;
 
 import net.fabricmc.api.ClientModInitializer;
 

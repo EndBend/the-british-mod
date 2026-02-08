@@ -1,5 +1,6 @@
 package com.github.endbend.thebritishmod;
 
+import com.github.endbend.thebritishmod.block.ModBlocks;
 import com.github.endbend.thebritishmod.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 import org.slf4j.Logger;
@@ -12,5 +13,6 @@ public class TheBritishMod implements ModInitializer {
     @Override
     public void onInitialize() {
         ModItems.registerModItems();
+        ModBlocks.registerModBlocks();
     }
 }

@@ -11,11 +11,13 @@ import net.minecraft.registry.RegistryKeys;
 import net.minecraft.util.Identifier;
 
 public class ModItems {
-    public static final Item ONE_POUND_COIN = registerItem("one_pound_coin", new Item(new Item.Settings().registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(TheBritishMod.MOD_ID, "one_pound_coin")))));
+    public static final Item ONE_POUND_COIN = registerItem("one_pound_coin", new Item.Settings().registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(TheBritishMod.MOD_ID, "one_pound_coin"))));
 
 
-    private static Item registerItem(String name, Item item) {
-        return Registry.register(Registries.ITEM, Identifier.of(TheBritishMod.MOD_ID, name), item);
+    private static Item registerItem(String name, Item.Settings itemSettings) {
+        RegistryKey<Item> key = RegistryKey.of(RegistryKeys.ITEM, Identifier.of(TheBritishMod.MOD_ID, name));
+        Item item = new Item(itemSettings.registryKey(key));
+        return Registry.register(Registries.ITEM, key, item);
     }
 
     public static void registerModItems() {
